@@ -25,3 +25,10 @@ tensorflow-datasets==4.9.10
 tensorflow-metadata==1.21.0
 importlib-resources==6.5.2
 ultralytics==8.4.212
+
+
+# module 4
+tensorflow-docs[vis]==2025.2.19.33219
+imageio==2.38.2
+tensorflow-hub==0.16.1
+setuptools<82
