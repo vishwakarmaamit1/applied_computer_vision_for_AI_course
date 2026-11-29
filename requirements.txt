@@ -32,3 +32,5 @@ tensorflow-docs[vis]==2025.2.19.33219
 imageio==2.38.2
 tensorflow-hub==0.16.1
 setuptools<82
+kagglehub==1.0.3
+python-ffmpeg==2.0.12
